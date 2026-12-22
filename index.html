@@ -634,10 +634,25 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
-:where(article, .content) :where(img[width][height]) { max-width:100%; height:auto; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style></head>
 
 <body data-home-feed="curated"><div data-post-index-navigation="true" aria-label="글 목록 안내"><a href="posts.html">글 목록</a></div>
+<main>
+<!-- bpaas-angle-batch-c1:start -->
+<section data-bpaas-angle="합정 셔츠룸 기록·후기 구분법">
+<h1>합정 셔츠룸 기록·후기 구분법</h1>
+<h2>합정 셔츠룸 후기와 기록은 어떻게 구분해 읽나요?</h2>
+<p>합정 셔츠룸 모음의 기록은 작성 시점과 조건이 적힌 것부터 신뢰하세요. 인원·시간·요일이 없는 후기는 지금 조건과 다를 수 있어, 칭찬보다 확인 항목을 뽑아내는 용도로 읽는 것이 맞습니다.</p>
+<p>확인 기준: 작성 시점 확인 · 인원·시간 조건 표기 · 확인 항목으로 변환. 이 페이지는 합정 셔츠룸 모음·추천 중에서도 합정 셔츠룸 기록·후기 구분법 각도만 다룹니다. 다음 단계로 <a href="https://shirts-hapjeong.xyz/services.html">합정 셔츠룸 예약 조건과 이동 기준은 어떻게 확인하나요?</a>에서 자리와 예약 조건을 확정하세요. <a href="/posts/gemini-coverage-20260705-745.html">관련 글 보기</a>에서 같은 각도의 글을 이어 볼 수 있습니다.</p>
+</section>
+<!-- bpaas-angle-batch-c1:end -->
+
+
+
+
+</main>
+
 
 <!-- 헤더 -->
 <header>
@@ -665,7 +680,7 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 <!-- 히어로 섹션 -->
 <section class="hero" id="home">
  <div class="hero-content">
- <h1>합정 셔츠룸<br><span class="accent-text">모음.zip</span></h1>
+ <div data-bpaas-demoted-h1="1">합정 셔츠룸<br><span class="accent-text">모음.zip</span></div>
  <p>내가 발로 뛰며 남긴 후기와 당시 기준 조건들이다. 이 블로그는 예약 대행 창구가 아니니, 실제 이용 문의는 각 업소별 기준과 확인 절차를 별도로 살펴야 맞다.</p>
  <div class="cta-group">
  <a href="#places" style="border:4px solid #ffffff; padding:8px 20px; color:#ffffff; font-size:1.2rem;">기록 보기 →</a>
